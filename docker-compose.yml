@@ -9,10 +9,9 @@ services:
     ports:
       - "167:80"
 
-  client:
-    build:
-      context: ./client
-      dockerfile: Dockerfile
-    container_name: my-first-project_client
-    ports:
-      - "168:80"
+  fastapi:
+    build: 
+      context: .
+      dockerfile: fastapi/Dockerfile
+    ports: 
+      - "1334:8000"
